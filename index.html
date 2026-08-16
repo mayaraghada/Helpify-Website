@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <!--pour télécharger les symboles et icones comme fcb ou insta-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!--mettre image dans l'onglet de navigation-->
+    <link rel="icon" type="image/x-icon" href="assets/img/logonv.png" />
+    <title>Acceuil - Helpify</title>
+
+    <!-- CSS -->
+    
+    <link rel="stylesheet" href="assets/css/utils.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/component.css" />
+    <link rel="stylesheet" href="assets/css/pages/home.css" />
+    <link rel="stylesheet" href="assets/css/i18n.css" />
+    
+    
+  </head>
+  <body>
+    <div id="navbar-container"></div>
+
+    <section class="hero-helpify">
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-label" data-i18n="hero_label">🌐 PLATEFORME DE GESTION D'ASSOCIATION</p>
+          <!-- Note: Le titre contient du HTML, le JSON devra inclure les balises <br> et <span> -->
+          <h1 class="hero-title" data-i18n="hero_title">
+            Gérez votre association <br />
+            <span class="text-green">en toute simplicité</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Helpify centralise la gestion de votre association : membres,
+            activités, communications et événements. Une plateforme unique pour
+            tous types d'associations, garantissant une organisation optimale et
+            une transparence totale.
+          </p>
+
+          <div class="hero-features">
+            <div class="feature-check">
+              <span class="check-icon">✓</span> <span data-i18n="hero_feat_1">Gestion des Membres</span>
+            </div>
+            <div class="feature-check">
+              <span class="check-icon">✓</span> <span data-i18n="hero_feat_2">Calendrier Partagé</span> 
+            </div>
+            <div class="feature-check">
+              <span class="check-icon">✓</span> <span data-i18n="hero_feat_3">Communication Centralisée</span>
+            </div>
+            <div class="feature-check">
+              <span class="check-icon">✓</span> <span data-i18n="hero_feat_4">Suivi des Activités</span>
+            </div>
+            <div class="feature-check">
+              <span class="check-icon">✓</span> <span data-i18n="hero_feat_5">Rapports Automatiques</span>
+            </div>
+          </div>
+
+          <div class="hero-button">
+            <a
+              href="http://51.38.51.70:4201/auth/login"
+              class="btn btn-primary"
+              target="_blank"
+              data-i18n="btn_start"
+              >🚀 Commencer gratuitement</a
+            >
+            <a
+              href="/pages/tutoriels.html"
+              class="btn btn-primary"
+              data-i18n="btn_tutorials"
+              >▶ Voir les tutoriels</a
+            >
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-avatars">
+              <img src="https://i.pravatar.cc/40?img=1" alt="User" />
+              <img src="https://i.pravatar.cc/40?img=2" alt="User" />
+              <img src="/assets/img/logo rahma.webp" alt="User" />
+            </div>
+            <div class="stat-text" data-i18n="hero_stat_text">
+              <strong>200+ Membre</strong>
+              <p>utilisent déjà Helpify</p>
+            </div>
+          </div>
+          
+        </div>
+
+        <div class="hero-testimonial">
+          <div class="testimonial-badge" data-i18n="testimonial_badge">⭐ Association Satisfaite</div>
+          <div class="testimonial-stars">
+            <a href="https://rahma.tn/" target="_blank"
+              ><img
+                class="testimonial-logo"
+                src="/assets/img/association-rahma-logo.png"
+                alt="User"
+            /></a>
+            ⭐⭐⭐⭐⭐<br />
+            <span class="nomassociation" data-i18n="nom_association"
+              >Association Rahma pour le Travail Social</span
+            >
+          </div>
+          <p data-i18n="testimonial_text">
+            "Helpify nous a permis de gagner un temps précieux. La gestion de
+            nos bénévoles et de nos bénéficiaires n'a jamais été aussi simple!"
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section">
+      <div class="container">
+        <div class="section-header-small" data-i18n="why_label">NOS ATOUTS</div>
+        <h2 class="section-title" data-i18n="why_title">
+          Pourquoi choisir <span class="text-green">Helpify</span> ?
+        </h2>
+        <p class="section-subtitle" data-i18n="why_subtitle">
+          Nous avons conçu une plateforme qui place la simplicité et
+          l'efficacité au cœur de la gestion associative. Quelle que soit votre
+          activité.
+        </p>
+        <a href="pages/fonctionnalites.html" class="link-arrow" data-i18n="link_features"
+          >Découvrir toutes les fonctionnalités →</a
+        >
+
+        <div class="features-grid-3">
+          <div class="feature-box">
+            <div class="feature-icon green">📊</div>
+            <h3 data-i18n="feat_central_title">Gestion Centralisée</h3>
+            <p data-i18n="feat_central_desc">
+              Tous vos membres, activités et ressources réunis au même endroit.
+              Un tableau de bord complet pour piloter votre association en toute
+              sérénité.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon green">🔒</div>
+            <h3 data-i18n="feat_sec_title">Sécurité & Confidentialité</h3>
+            <p data-i18n="feat_sec_desc">
+              Vos données sont protégées. Chaque membre accède uniquement aux
+              informations qui le concernent, avec un système de rôles et
+              permissions personnalisable.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon green">⚡</div>
+            <h3 data-i18n="feat_simple_title">Simple et Rapide</h3>
+            <p data-i18n="feat_simple_desc">
+              Interface intuitive qui ne nécessite aucune formation technique.
+              Inscriptions, communications et gestion des événements en quelques
+              clics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---Video section--->
+    <section class="sectionvideo">
+      <h1 class="titrevideo" data-i18n="video_title">Découvrez Helpify en Deux Minutes</h1>
+      <video src="/assets/img/helpifycompressed.mp4" controls></video>
+    </section>
+
+    <section class="profiles-section">
+      <div class="container">
+        <h2 class="section-title-center" data-i18n="profile_title">Fonctionnalités par Profil</h2>
+        <p class="section-subtitle-center" data-i18n="profile_sub">
+          Que vous soyez administrateur, membre actif ou nouvel adhérent,
+          Helpify a les outils qu'il vous faut.
+        </p>
+
+        <div class="profiles-grid">
+          <!-- Administrateurs -->
+          <div class="profile-card">
+            <div class="profile-icon">👨‍💼</div>
+            <h3 data-i18n="prof_admin">Administrateurs</h3>
+            <ul class="profile-features">
+              <li data-i18n="prof_admin1">✓ Gestion complète des membres</li>
+              <li data-i18n="prof_admin2">✓ Planification des événements</li>
+              <li data-i18n="prof_admin3">✓ Suivi des présences</li>
+              <li data-i18n="prof_admin4">✓ Rapports et statistiques</li>
+            </ul>
+            <a href="pages/fonctionnalites.html" class="link-arrow-green" data-i18n="prof_link_admin"
+              >Explorer Admin →</a
+            >
+          </div>
+
+          <!-- Membres Actifs -->
+          <div class="profile-card">
+            <div class="profile-icon">🤝</div>
+            <h3 data-i18n="prof_member">Membres Actifs</h3>
+            <ul class="profile-features">
+              <li data-i18n="prof_member1">✓ S'inscrire aux activités</li>
+              <li data-i18n="prof_member2">✓ Consulter le calendrier</li>
+              <li data-i18n="prof_member3">✓ Échanger avec les membres</li>
+              <li data-i18n="prof_member4">✓ Suivre sa participation</li>
+            </ul>
+            <a href="pages/fonctionnalites.html" class="link-arrow-green" data-i18n="prof_link_member"
+              >Explorer membre →</a
+            >
+          </div>
+
+          <!-- Nouveaux Adhérents -->
+          <div class="profile-card">
+            <div class="profile-icon">👥</div>
+            <h3 data-i18n="prof_new">Nouveaux Adhérents</h3>
+            <ul class="profile-features">
+              <li data-i18n="prof_new1">✓ Inscription simplifiée</li>
+              <li data-i18n="prof_new2">✓ Découvrir les activités</li>
+              <li data-i18n="prof_new2">✓ Rencontrer les membres</li>
+              <li data-i18n="prof_new2">✓ Intégration facilitée</li>
+            </ul>
+            <a href="pages/fonctionnalites.html" class="link-arrow-green" data-i18n="prof_link_new"
+              >Explorer Nouveau Adhérent →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works">
+      <div class="container">
+        <h2 class="section-title-center" data-i18n="how_title">Comment ça marche ?</h2>
+        <p class="section-subtitle-center" data-i18n="how_subtitle" >
+          Trois étapes simples pour démarrer avec votre association.
+        </p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-icon">📝</div>
+            <h3 data-i18n="how_step1_title">1. Créez votre compte</h3>
+            <p data-i18n="how_step1_desc">
+              Inscrivez votre association et configurez vos paramètres en
+              quelques minutes. Essai gratuit sans engagement.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon">👥</div>
+            <h3 data-i18n="how_step2_title">2. Ajoutez vos membres</h3>
+            <p data-i18n="how_step2_desc">
+              Invitez vos membres à rejoindre la plateforme. Ils pourront
+              s'inscrire facilement et accéder à leur espace personnel.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon">🚀</div>
+            <h3 data-i18n="how_step3_title">3. Organisez vos activités</h3>
+            <p data-i18n="how_step3_desc">
+              Planifiez vos événements, communiquez avec vos membres et gérez
+              votre association en toute simplicité.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="associations-types">
+      <div class="container">
+        <h2 class="section-title-center" data-i18n="assoc_types_title">Pour tous types d'associations</h2>
+        <p class="section-subtitle-center" data-i18n="assoc_types_subtitle">
+          Helpify s'adapte à votre secteur d'activité et à vos besoins spécifiques.
+        </p>
+
+        <div class="types-grid">
+          <!-- Sportives -->
+          <div class="type-card">
+            <div class="type-icon">⚽</div>
+            <h4 data-i18n="type_sport_title">Sportives</h4>
+            <p data-i18n="type_sport_desc">Clubs, équipes, fédérations</p>
+          </div>
+          
+          <!-- Culturelles -->
+          <div class="type-card">
+            <div class="type-icon">🎭</div>
+            <h4 data-i18n="type_culture_title">Culturelles</h4>
+            <p data-i18n="type_culture_desc">Théâtre, musique, arts</p>
+          </div>
+          
+          <!-- Éducatives -->
+          <div class="type-card">
+            <div class="type-icon">📚</div>
+            <h4 data-i18n="type_edu_title">Éducatives</h4>
+            <p data-i18n="type_edu_desc">Écoles, formations, ateliers</p>
+          </div>
+          
+          <!-- Environnementales -->
+          <div class="type-card">
+            <div class="type-icon">🌱</div>
+            <h4 data-i18n="type_env_title">Environnementales</h4>
+            <p data-i18n="type_env_desc">Écologie, développement durable</p>
+          </div>
+          
+          <!-- Solidaires -->
+          <div class="type-card">
+            <div class="type-icon">🤝</div>
+            <h4 data-i18n="type_sol_title">Solidaires</h4>
+            <p data-i18n="type_sol_desc">Humanitaire, entraide, bénévolat</p>
+          </div>
+          
+          <!-- Sociales -->
+          <div class="type-card">
+            <div class="type-icon">👥</div>
+            <h4 data-i18n="type_soc_title">Sociales</h4>
+            <p data-i18n="type_soc_desc">Quartier, jeunesse, seniors</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-section">
+      <div class="container">
+        <h2 data-i18n="cta_title">Prêt à simplifier la gestion de votre association ?</h2>
+        <p data-i18n="cta_desc">
+          Rejoignez des centaines d'associations qui utilisent déjà Helpify pour
+          gérer leurs membres, organiser leurs activités et communiquer
+          efficacement.
+        </p>
+        <div class="cta-buttons">
+          <a
+            href="http://51.38.51.70:4201/auth/login"
+            target="_blank"
+            class="btn btn-white"
+            data-i18n="cta_btn"
+            >🚀 Essaiez MAINTENANT</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+
+    <!-- JavaScript -->
+     
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/i18n.js"></script>
+
+  </body>
+</html>

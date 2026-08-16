@@ -1,0 +1,355 @@
+/* ============================================
+   TUTORIALS.CSS - Page Tutoriels Helpify
+   ============================================ */
+
+/* ========== HERO SECTION ========== */
+.tutorials-hero {
+    background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+    padding: var(--spacing-2xl) 0 var(--spacing-xl);
+    text-align: center;
+}
+
+.tutorials-hero .hero-title {
+    font-size: var(--font-3xl);
+    font-weight: 800;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-dark);
+}
+
+.tutorials-hero .hero-subtitle {
+    font-size: var(--font-md);
+    color: var(--text-light);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* ========== TUTORIALS GRID ========== */
+.tutorials-section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--bg-light);
+}
+
+.tutorials-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: var(--spacing-md);
+}
+
+/* ========== TUTORIAL CARD ========== */
+.tutorial-card {
+    background-color: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-normal);
+    cursor: pointer;
+}
+
+.tutorial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* ========== THUMBNAIL ========== */
+.tutorial-thumbnail {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background-color: var(--bg-light);
+}
+
+.tutorial-thumbnail img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ========== PLAY OVERLAY ========== */
+.play-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity var(--transition-normal);
+}
+
+.tutorial-card:hover .play-overlay {
+    opacity: 1;
+}
+
+/* ========== TUTORIAL CONTENT ========== */
+.tutorial-content {
+    padding: var(--spacing-md);
+}
+
+.tutorial-category {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--spacing-sm);
+    background-color: #baffbc;
+    color: #1878148b;
+}
+
+
+.tutorial-title {
+    font-size: var(--font-lg);
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: var(--spacing-xs);
+    line-height: 1.3;
+}
+
+.tutorial-description {
+    font-size: var(--font-sm);
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-sm);
+}
+
+/* ========== TUTORIAL META ========== */
+.tutorial-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--spacing-sm);
+    border-top: 1px solid var(--bg-light);
+}
+
+.tutorial-views {
+    font-size: var(--font-xs);
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.tutorial-link {
+    font-size: var(--font-sm);
+    color: var(--primary-color);
+    font-weight: 500;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    transition: gap var(--transition-fast);
+}
+
+.tutorial-link:hover {
+    gap: 0.6rem;
+    color: var(--primary-dark);
+}
+
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeIn {
+    from {
+        transform: translateY(20px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.tutorial-card {
+    animation: fadeIn 0.5s ease;
+}
+
+
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 1025px) {
+    .tutorials-hero .hero-title {
+        font-size: var(--font-2xl);
+    }
+    
+    .tutorials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* youtube
+
+        .tutorial-thumbnail {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+ 
+        .tutorial-thumbnail img {
+            transition: transform 0.35s ease;
+            display: block;
+            width: 100%;
+        }
+ 
+        .tutorial-card:hover .tutorial-thumbnail img {
+            transform: scale(1.05);
+        }
+ 
+        .yt-hover-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+ 
+        .tutorial-card:hover .yt-hover-overlay {
+            background: rgba(0, 0, 0, 0.45);
+        }
+ 
+        .yt-play-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: #FF0000;
+            border-radius: 14px;
+            opacity: 0;
+            transform: scale(0.7);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 4px 20px rgba(255,0,0,0.4);
+        }
+ 
+        .tutorial-card:hover .yt-play-btn {
+            opacity: 1;
+            transform: scale(1);
+        }
+ 
+        .yt-play-btn svg {
+            width: 26px;
+            height: 26px;
+            fill: white;
+            margin-left: 3px;
+        }
+ 
+       
+        .yt-modal-backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+ 
+        .yt-modal-backdrop.is-open {
+            display: flex;
+        }
+ 
+        .yt-modal {
+            background: #0f0f0f;
+            border-radius: 14px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 780px;
+            box-shadow: 0 24px 80px rgba(0,0,0,0.7);
+            animation: modalIn 0.25s ease;
+        }
+ 
+        @keyframes modalIn {
+            from { opacity: 0; transform: scale(0.94) translateY(12px); }
+            to   { opacity: 1; transform: scale(1) translateY(0); }
+        }
+ 
+        .yt-modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 16px;
+            background: #1a1a1a;
+        }
+ 
+        .yt-modal-title {
+            font-size: 14px;
+            font-weight: 500;
+            color: #f1f1f1;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+ 
+        .yt-modal-title svg {
+            width: 20px;
+            height: 20px;
+            fill: #FF0000;
+            flex-shrink: 0;
+        }
+ 
+        .yt-modal-close {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #aaa;
+            font-size: 22px;
+            line-height: 1;
+            padding: 2px 6px;
+            border-radius: 6px;
+            transition: background 0.2s, color 0.2s;
+        }
+ 
+        .yt-modal-close:hover {
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+        }
+ 
+        .yt-modal-player {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            background: #000;
+        }
+ 
+        .yt-modal-player iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+ 
+        .yt-modal-footer {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 10px 16px;
+            background: #1a1a1a;
+            gap: 12px;
+        }
+ 
+        .yt-open-external {
+            font-size: 12px;
+            color: #aaa;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: color 0.2s;
+        }
+ 
+        .yt-open-external:hover {
+            color: #FF0000;
+        }
+ 
+        .yt-open-external i {
+            font-size: 11px;
+        }
+*/

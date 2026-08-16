@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="icon" type="image/png" href="../assets/img/logonv.png" />
+    <title>Contact - Helpify</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/utils.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/component.css" />
+    <link rel="stylesheet" href="../assets/css/pages/contact.css" />
+    <link rel="stylesheet" href="../assets/css/i18n.css" />
+
+    <!--EMAIL JS-->
+    <!--Charger la bibliothèque EmailJS-->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+    ></script>
+
+    <!--Ta clé publique (identifie ton compte)-->
+    <script type="text/javascript">
+      (function () {
+        emailjs.init("-iiqWMr7O9aDEDJpb");
+      })();
+    </script>
+    
+  </head>
+  <body>
+    <div id="navbar-container"></div>
+
+    <!-- HERO SECTION -->
+    <section class="contact-hero">
+      <div class="container">
+        <h1 data-i18n="contact_title">Contactez-nous</h1>
+        <p data-i18n="contact_sub">
+          Une question ? Une suggestion ? Notre équipe est là pour vous aider
+          à<br />gérer votre association en toute simplicité.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT MAIN SECTION -->
+    <section class="contact-main">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- FORMULAIRE -->
+
+          <div class="contact-form-section">
+            <form class="contact-form-helpify" id="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nom" data-i18n="form_name">Nom complet</label>
+                  <input
+                    name="nom_complet"
+                    type="text"
+                    id="nom"
+                    class="form-input-helpify"
+                    data-i18n="form_name"
+                    placeholder="Jean Dupont"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email" data-i18n="form_email">Adresse email</label>
+                  <input
+                    name="email_visiteur"
+                    type="email"
+                    id="email"
+                    class="form-input-helpify"
+                    data-i18n="form_email"
+                    placeholder="jean@exemple.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="sujet" data-i18n="form_subject">Sujet</label>
+                <select
+                  name="sujet_message"
+                  id="sujet"
+                  class="form-input-helpify"
+                  required
+                >
+                  <option value="" data-i18n="form_subject1">Sélectionnez un sujet</option>
+                  <option value="info" data-i18n="form_subject2">Demande d'information</option>
+                  <option value="support" data-i18n="form_subject3">Support technique</option>
+                  <option value="partenariat" data-i18n="form_subject4">Partenariat</option>
+                  <option value="autre" data-i18n="form_subject5">Autre</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message" data-i18n="form_message">Votre message</label>
+                <textarea
+                  name="message_contenu"
+                  id="message"
+                  class="form-input-helpify"
+                  rows="6"
+                  data-i18n="form_message"
+                  placeholder="Bonjour, je vous contacte car..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" data-i18n="btn_send">
+                ✈️ Envoyer le message
+              </button>
+            </form>
+          </div>
+
+          <!-- COORDONNÉES -->
+          <div class="contact-info-section">
+            <div class="contact-card-green">
+              <h3 data-i18n="contact_info_title">Nos Coordonnées</h3>
+
+              <div class="contact-item-helpify">
+                <div class="contact-icon">📧</div>
+                <div class="contact-details">
+                  <strong data-i18n="info_email_label">Email</strong>
+                  <p>contact@helpify.org</p>
+                </div>
+              </div>
+
+              <div class="contact-item-helpify">
+                <div class="contact-icon">📞</div>
+                <div class="contact-details">
+                  <strong data-i18n="info_phone_label">Téléphone</strong>
+                  <p data-i18n="num_tel">+216 56 747 435</p>
+                  <small data-i18n="info_hours">Du Lundi au Vendredi, 9h-18h</small>
+                </div>
+              </div>
+
+              <div class="contact-item-helpify">
+                <div class="contact-icon">📍</div>
+                <div class="contact-details">
+                  <strong data-i18n="info_office_label">Bureau Principal</strong>
+                  <p data-i18n="contact_address">
+                    Immeuble Jasmin, Rue Larbi Zarrouk Mahfar<br />8011 Nabeul,
+                    Tunisie
+                  </p>
+                </div>
+              </div>
+
+              <div class="social-section">
+                <p><strong data-i18n="info_follow">Suivez notre actualité</strong></p>
+                <div class="social-icons-helpify">
+                  <a
+                    href="https://www.facebook.com/profile.php?id=61585259108214 "
+                    target="_blank"
+                    class="social-icon"
+                    ><i class="fab fa-facebook"></i
+                  ></a>
+                  <a
+                    href="https://www.instagram.com/helpify_devwise.tn?igsh=MTZza2t4NG01cTNwYQ=="
+                    target="_blank"
+                    class="social-icon"
+                    ><i class="fab fa-instagram"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- MAP -->
+            <div class="map-marker" data-i18n="map_marker_label">📍 Notre Bureau</div>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3209.043356339638!2d10.7396534!3d36.4565085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1302991929b0f0fb%3A0x722699770529208!2sDevWise!5e0!3m2!1sfr!2stn!4v1767972856853!5m2!1sfr!2stn"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+             
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+
+
+    <!--Popup-->
+  <div id="customPopup" class="popup-overlay">
+    <div class="popup-content">
+      <div class="popup-icon">✔</div>
+      <h3 class="popup-title" data-i18n="popup_success_title">Message envoyé avec succès !</h3>
+      <p class="popup-message" data-i18n="popup_success_message">Nous vous répondrons dans les plus brefs délais.</p>
+      <button class="popup-close" onclick="closePopup()" data-i18n="btn_ok">OK</button>
+    </div>
+  </div>
+
+    <!-- JavaScript -->
+  
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/i18n.js"></script>
+   
+  </body>
+</html>

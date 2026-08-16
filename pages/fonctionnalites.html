@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../assets/img/logonv.png">
+    <title>Fonctionnalités - Helpify</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/utils.css">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/component.css">
+    <link rel="stylesheet" href="../assets/css/pages/fonctionnalites.css">
+    <link rel="stylesheet" href="../assets/css/i18n.css" />
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <section class="hero-features">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-content-left">
+                <h1 class="hero-title-features" data-i18n="feat_hero_title">
+                    Découvrez tous les outils<br>
+                    pour gérer votre<br>
+                    <span class="text-green">association</span>
+                </h1>
+                <p class="hero-subtitle-features" data-i18n="feat_hero_sub">
+                    Une gestion complète pour les administrateurs, des outils 
+                    collaboratifs pour les membres, et une expérience simplifiée 
+                    pour tous.
+                </p>
+                <div class="hero-cta-buttons">
+                    <a href="http://51.38.51.70:4201/auth/login" target="_blank" class="btn btn-primary" data-i18n="btn_start_now">Commencer maintenant</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-right">
+                <img src="https://images.unsplash.com/photo-1556484687-30636164638b?w=600" alt="Team collaboration">
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- TABS SECTION -->
+    <section class="features-tabs">
+        <div class="container">
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="admin" data-i18n="feat_tab_1">Administrateurs</button>
+                <button class="tab-btn" data-tab="volunteers" data-i18n="feat_tab_2">Membres</button>
+                <button class="tab-btn" data-tab="users" data-i18n="feat_tab_3">Nouveaux Adhérents</button>
+            </div>
+            
+            <!-- ADMIN TAB -->
+            <div class="tab-content active" id="admin">
+                <div class="features-section-header">
+                    <div class="feature-icon-large">🔧</div>
+                    <h2 data-i18n="feat_admin_title">ADMINISTRATION</h2>
+                    <h3 data-i18n="feat_admin_sub">Outils de gestion centralisée</h3>
+                    <p data-i18n="feat_admin_desc">
+                        Gérez l'ensemble de votre association depuis un seul tableau de bord. 
+                        Membres, activités, finances et communications, tout est centralisé.
+                    </p>
+                </div>
+            
+                <div class="features-list-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">👥</div>
+                        <h4 data-i18n="feat_admin_1_title">Gestion des Membres</h4>
+                        <p data-i18n="feat_admin_1_desc">
+                            Base de données complète avec historique, coordonnées, et niveau 
+                            d'engagement. Import/export facilité.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">📅</div>
+                        <h4 data-i18n="feat_admin_2_title">Calendrier Partagé</h4>
+                        <p data-i18n="feat_admin_2_desc">
+                            Planifiez vos événements, réunions et activités. Synchronisation 
+                            automatique avec les calendriers personnels.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">📊</div>
+                        <h4 data-i18n="feat_admin_3_title">Statistiques</h4>
+                        <p data-i18n="feat_admin_3_desc">
+                            Tableaux de bord interactifs pour suivre la participation, 
+                            l'engagement et l'évolution de votre association.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">💰</div>
+                        <h4 data-i18n="feat_admin_4_title">Gestion Financière</h4>
+                        <p data-i18n="feat_admin_4_desc">
+                            Suivi des cotisations, dépenses et revenus. Génération automatique 
+                            de reçus et rapports financiers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- VOLUNTEERS TAB -->
+            <div class="tab-content" id="volunteers">
+                <div class="features-section-header">
+                    <div class="feature-icon-large">🤝</div>
+                    <h2 data-i18n="feat_mem_title">MEMBRES</h2>
+                    <h3 data-i18n="feat_mem_sub">Inscription et adhésion simplifiées</h3>
+                    <p data-i18n="feat_mem_desc">Notre système de vérification permet aux administrateurs de passer en revue les activités rapidement, Rejoignez les activités et suivez votre participation.</p>
+                </div>
+                
+                <div class="split-view">
+                    <div class="split-content">
+                        <ul class="check-list">
+                            <li data-i18n="feat_mem_check_1">✓ Vérification d'identité sécurisée</li>
+                            <li data-i18n="feat_mem_check_2">✓ Historique des actions</li>
+                            <li data-i18n="feat_mem_check_3">✓ Système d'évaluation</li>
+                        </ul>
+                    </div>
+                    <div class="split-image">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" alt="Validation">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- USERS TAB -->
+            <div class="tab-content" id="users">
+                <div class="features-section-header">
+                    <div class="feature-icon-large">🌟</div>
+                    <h2 data-i18n="feat_new_title">NOUVEAUX ADHÉRENTS</h2>
+                    <h3 data-i18n="feat_new_sub">Rejoindre une association<br>n'a jamais été aussi simple</h3>
+                    <p data-i18n="feat_new_desc">
+                        Processus d'inscription intuitif et intégration facilitée pour 
+                        découvrir rapidement la vie de l'association.
+                    </p>
+                </div>
+                
+                <div class="features-list-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">📝</div>
+                        <h4 data-i18n="feat_new_1_title">Inscription Simplifiée</h4>
+                        <p data-i18n="feat_new_1_desc">
+                            Formulaire en ligne intuitif avec paiement sécurisé de la cotisation. 
+                            Validation automatique.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">🎯</div>
+                        <h4 data-i18n="feat_new_2_title">Découverte des Activités</h4>
+                        <p data-i18n="feat_new_2_desc">
+                            Catalogue complet des activités proposées avec descriptions, horaires 
+                            et modalités d'inscription.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">👥</div>
+                        <h4 data-i18n="feat_new_3_title">Annuaire des Membres</h4>
+                        <p data-i18n="feat_new_3_desc">
+                            Trouvez et contactez les membres partageant vos centres d'intérêt 
+                            (avec respect de la confidentialité).
+                        </p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-sm">📚</div>
+                        <h4 data-i18n="feat_new_4_title">Guide d'Accueil</h4>
+                        <p data-i18n="feat_new_4_desc">
+                            Documents de bienvenue, règlement intérieur et toutes les infos 
+                            pratiques accessibles en ligne.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <br><br>
+
+    <section class="transparency-section">
+        <div class="container">
+            <div class="section-label-center" data-i18n="transp_label">✨ AVANTAGES CLÉS</div>
+            <h2 class="section-title-center" data-i18n="transp_title">Une Plateforme Pensée pour Vous</h2>
+            <p class="section-subtitle-center" data-i18n="transp_sub">
+                Helpify regroupe tous les outils dont vous avez besoin pour gérer 
+                votre association efficacement.
+            </p>
+            
+            <div class="transparency-grid">
+                <div class="transparency-card">
+                    <div class="transparency-icon">📋</div>
+                    <h3 data-i18n="transp_1_title">Tout Centralisé</h3>
+                    <p data-i18n="transp_1_desc">
+                        Fini les outils éparpillés. Gérez membres, événements, finances 
+                        et communications depuis une seule plateforme.
+                    </p>
+                </div>
+                
+                <div class="transparency-card">
+                    <div class="transparency-icon">🔒</div>
+                    <h3 data-i18n="transp_2_title">Données Sécurisées</h3>
+                    <p data-i18n="transp_2_desc">
+                        Hébergement européen, chiffrement des données et sauvegardes 
+                        quotidiennes pour une sécurité maximale.
+                    </p>
+                </div>
+                
+                <div class="transparency-card">
+                    <div class="transparency-icon">📱</div>
+                    <h3 data-i18n="transp_3_title">Accessible Partout</h3>
+                    <p data-i18n="transp_3_desc">
+                        Utilisez Helpify depuis n'importe quel appareil : ordinateur, 
+                        tablette ou smartphone. Interface responsive.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-container"></div>
+
+    <!-- JavaScript -->
+    
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/i18n.js"></script>
+   
+
+    
+</body>
+</html>

@@ -1,0 +1,37 @@
+<nav class="navbar-helpify">
+  <div class="container">
+    <!-- Bouton hamburger (visible sur mobile) -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+      <img src="/assets/img/menu-icon.png" alt="hamburger">
+    </button>
+
+    <div class="navbar-logo">
+      <a href="/index.html"><img src="/assets/img/logo.jpg" alt="logo" /></a>
+    </div>
+
+    <!-- Menu desktop et sidebar mobile -->
+    <ul class="navbar-menu" id="navbarMenu">
+      <button class="menu-close" id="menuClose" aria-label="Fermer">×</button>
+      <li><a href="/index.html" data-page="home" data-i18n="nav_home" >Accueil</a></li>
+      <li><a href="/pages/a-propos.html" data-page="about" data-i18n="nav_about">À propos</a></li>
+      <li>
+        <a href="/pages/fonctionnalites.html" data-page="features" data-i18n="nav_features">Fonctionnalités</a>
+      </li>
+      <li><a href="/pages/contact.html" data-page="contact" data-i18n="nav_contact">Contact</a></li>
+
+      <!-- Sélecteur de langue -->
+      <li class="lang-selector-container">
+        <select id="language-selector" class="lang-select">
+            <option value="fr">🇫🇷 FR</option>
+            <option value="eng">🇬🇧 EN</option>
+            <option value="ar">🇹🇳 AR</option>
+        </select>
+      </li>
+
+    </ul>
+
+
+    <!-- Overlay pour fermer le menu en cliquant à l'extérieur -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+  </div>
+</nav>
